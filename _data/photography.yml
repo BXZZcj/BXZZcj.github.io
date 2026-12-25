@@ -70,6 +70,12 @@
   alt: "A single dried stem in the snow"
   row: 6
   full_width: 1600
+- image: "photo-31"
+  width: 4000
+  height: 2670
+  alt: "A hand holding wildflowers beside a lake"
+  row: 7
+  full_width: 2400
 - image: "photo-10-49f0c843"
   width: 4000
   height: 2670
@@ -80,7 +86,7 @@
   width: 3024
   height: 4528
   alt: "Wildflowers and tall pines below snowy mountains"
-  row: 7
+  row: 8
   full_width: 1603
 - image: "photo-06-8721dc58"
   width: 4528
